@@ -19,7 +19,7 @@ Welcome to the Order 66 wiki! This Salesforce app uses Aura components to help t
 * jediTable
 * newJedi
 * newPlanet
-* order66Pic
+* [order66Pic](https://github.com/learnbenlearn/order-66/wiki/order66Pic)
 * planetFilter
 * rankFilter
 
