@@ -1,6 +1,7 @@
 Welcome to the Order 66 wiki! This Salesforce app uses Aura components to help the Empire keep track of the Jedi that they've successfully eliminated and those that remain primarily through Aura components.
 
 [ERD](https://github.com/learnbenlearn/order-66/wiki/ERD)
+
 [Aura Component Relation Diagram](https://github.com/learnbenlearn/order-66/wiki/Aura-Component-Relation-Diagram)
 
 ## Apex Class
