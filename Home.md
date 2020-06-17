@@ -28,4 +28,4 @@ Welcome to the Order 66 wiki! This Salesforce app uses Aura components to help t
 * filterReset
 * [filterSelect](https://github.com/learnbenlearn/order-66/wiki/filterSelect)
 * jediCreated
-* jediSelected
+* [jediSelected](https://github.com/learnbenlearn/order-66/wiki/jediSelected)
