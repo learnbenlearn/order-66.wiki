@@ -1,5 +1,3 @@
-# Jedi__c
-
 This custom object is used to track information about members of the Jedi order, such as their rank, race, and current location (if known).
 
 ## Fields
