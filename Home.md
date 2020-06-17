@@ -25,7 +25,7 @@ Welcome to the Order 66 wiki! This Salesforce app uses Aura components to help t
 
 ## Lightning Events
 
-* filterReset
+* [filterReset](https://github.com/learnbenlearn/order-66/wiki/filterReset)
 * [filterSelect](https://github.com/learnbenlearn/order-66/wiki/filterSelect)
 * [jediCreated](https://github.com/learnbenlearn/order-66/wiki/jediCreated)
 * [jediSelected](https://github.com/learnbenlearn/order-66/wiki/jediSelected)
