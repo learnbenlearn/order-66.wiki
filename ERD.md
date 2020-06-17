@@ -2,5 +2,5 @@
 
 ## Objects
 
-* Jedi__c
+* [Jedi__c](https://github.com/learnbenlearn/order-66/wiki/Jedi__c)
 * Planet__c
