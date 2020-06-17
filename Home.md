@@ -12,7 +12,7 @@ Welcome to the Order 66 wiki! This Salesforce app uses Aura components to help t
 
 * assignmentBox
 * eliminatedFilter
-* executeOrder66
+* [executeOrder66](https://github.com/learnbenlearn/order-66/wiki/executeOrder66)
 * homePageContainer
 * jediDataOverview
 * jediFilters
