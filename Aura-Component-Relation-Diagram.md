@@ -1,1 +1,1 @@
-<img src="https://github.com/learnbenlearn/order-66/blob/master/order66.png"/>
+<img src="https://github.com/learnbenlearn/order-66/blob/master/aura_relation_diagram.png"/>
