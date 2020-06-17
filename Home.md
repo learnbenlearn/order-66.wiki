@@ -11,10 +11,7 @@ Welcome to the Order 66 wiki! This Salesforce app uses Aura components to help t
 * assignmentBox
 * eliminatedFilter
 * executeOrder66
-* filterReset
-* filterSelect
 * homePageContainer
-* jediCreated
 * jediDataOverview
 * jediFilters
 * jediTable
@@ -23,3 +20,9 @@ Welcome to the Order 66 wiki! This Salesforce app uses Aura components to help t
 * order66Pic
 * planetFilter
 * rankFilter
+
+## Lightning Events
+
+* filterReset
+* filterSelect
+* jediCreated
