@@ -2,6 +2,6 @@
 
 This component event is fired when a user selects a Jedi in the Jedi table and propagates the Id of the chosen Jedi. This Id is then used in a force:recordData component in the assignmentBox Aura component.
 
-## Attributes
+## Parameters
 
 * jediId (String)
