@@ -4,4 +4,7 @@ This component event is fired whenever the user selects either a rank, planet, o
 
 ## Parameters
 
-* filterValue (String)
+| name | type | default |
+| ---- | ---- | ------- |
+| filterValue | String | |
+| filterType | String | |
