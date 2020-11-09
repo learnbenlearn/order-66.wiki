@@ -6,7 +6,7 @@ Welcome to the Order 66 wiki! This Salesforce app uses Aura components to help t
 
 ## Apex Class
 
-* order66Controller
+* Order66Controller
 
 ## Aura Components
 
