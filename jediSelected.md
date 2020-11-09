@@ -4,4 +4,6 @@ This component event is fired when a user selects a Jedi in the Jedi table and p
 
 ## Parameters
 
-* jediId (String)
+| name | type | default |
+| ---- | ---- | ------- |
+| jediId | String | |
