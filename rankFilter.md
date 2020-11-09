@@ -1,6 +1,6 @@
 [Source](https://github.com/learnbenlearn/order-66/tree/master/force-app/main/default/aura/rankFilter)
 
-This component displays a filter to display on Jedi of a certain rank in jediTable.
+This component contains a filter to display on Jedi of a certain rank in jediTable.
 
 **Component Bundle**
 
