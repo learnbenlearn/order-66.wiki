@@ -8,7 +8,7 @@
 **getRanks**
 * **Return Type:** List<String>
 
-* **Purpose:** Retrieves all Jedi ranks for display in rankFilter Aura component
+* **Purpose:** Retrieves all Jedi ranks for display in filter Aura component
 
 **getUsers**
 * **Return Type:** List<User>
