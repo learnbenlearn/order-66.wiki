@@ -4,7 +4,7 @@ Welcome to the Order 66 wiki! This Salesforce app uses Aura components to help t
 
 [Aura Component Relation Diagram](https://github.com/learnbenlearn/order-66/wiki/Aura-Component-Relation-Diagram)
 
-## Apex Class
+## Apex Classes
 
 * [Order66Controller](https://github.com/learnbenlearn/order-66/wiki/Order66Controller)
 
