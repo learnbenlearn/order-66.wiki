@@ -1,5 +1,9 @@
-# Big Heading
+# Because these are headings
+## they automatically render on newlines even without spacing in between
+* the same applies
+* for bulleted lists
 
-## Little Bit Smaller
+but raw text won't
+appear on a newline
 
-### Smaller Still
+unless there's a blank line before it
