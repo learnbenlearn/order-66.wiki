@@ -10,15 +10,15 @@ Welcome to the Order 66 wiki! This Salesforce app uses Aura components to help t
 
 ## Aura Components
 
-* homePageContainer
-  * assignmentBox
+* [homePageContainer](https://github.com/learnbenlearn/order-66/wiki/homePageContainer)
+  * [assignmentBox](https://github.com/learnbenlearn/order-66/wiki/assignmentBox)
   * [executeOrder66](https://github.com/learnbenlearn/order-66/wiki/executeOrder66)
-  * jediDataOverview
-    * jediFilters
+  * [jediDataOverview](https://github.com/learnbenlearn/order-66/wiki/jediDataOverview)
+    * [jediFilters](https://github.com/learnbenlearn/order-66/wiki/jediFilters)
       * [filter](https://github.com/learnbenlearn/order-66/wiki/filter)
-    * jediTable
-  * newJedi
-  * newPlanet
+    * [jediTable](https://github.com/learnbenlearn/order-66/wiki/jediTable)
+  * [newJedi](https://github.com/learnbenlearn/order-66/wiki/newJedi)
+  * [newPlanet](https://github.com/learnbenlearn/order-66/wiki/newPlanet)
   * [order66Pic](https://github.com/learnbenlearn/order-66/wiki/order66Pic)
 
 ## Lightning Events
