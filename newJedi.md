@@ -1,4 +1,4 @@
-# [Source](https://github.com/learnbenlearn/order-66/tree/master/force-app/main/default/aura/newJedi)
+[Source](https://github.com/learnbenlearn/order-66/tree/master/force-app/main/default/aura/newJedi)
 
 This component holds a <lightning:recordForm> to insert a new Jedi into the database.
 
