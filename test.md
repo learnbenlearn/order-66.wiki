@@ -16,17 +16,17 @@ This component does these things.
 **Attributes**
 
 | name | type | default |
-| - - - - - - - - - | - - - - - - -  | - - - - - - - - - - -  |
+| ----------- | ---------- | ------------- |
 
 **Event Handlers**
 
 | name | event | action |
-| - - - - - - - - - | - - - - - - - -   | - - - - - - - - - -  |
+| ----------- | ------------ | ------------ |
 
 **Events Fired**
 
 | name | type |
-| - - - - - - - - - | - - - - - - -  |
+| ----------- | --------- |
 
 **componentNameHelper.js Functions**
 * functionName does this
