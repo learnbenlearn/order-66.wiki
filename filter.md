@@ -1,37 +1,40 @@
 [Source](https://github.com/learnbenlearn/order-66/tree/master/force-app/main/default/aura/filter)
 
-This component contains a filter to display only Jedi of a certain rank in jediTable.
+This component contains a filter to display only Jedi of a certain rank, Jedi on a particular planet, or Jedi who have either been eliminated or are still living in jediTable.
 
 **Component Bundle**
 
-* rankFilter.cmp
-* rankFilterController.js
-* rankFilterHelper.js
+* filter.cmp
+* filterController.js
+* filterHelper.js
 
 **Attributes**
 
 | name | type | default |
 | ---- | ---- | ------- |
-| rankOptions | String[] | |
-| chosenRank | String | |
+| options | String[] | |
+| chosenOption | String | |
+| whatFilter | String | |
 
 **Event Handlers**
 
 | name | value | action |
 | ---- | ----- | ------ |
 | init | {!this} | doInit |
-| change | {!v.chosenRank} | fireChangeEvt
+| change | {!v.chosenOption} | fireChangeEvt |
 
 **Events Fired**
 
 | name | type |
 | ---- | ---- |
-| rankChange | c:filterSelect |
+| filterChange | c:filterSelect |
 
-**rankFilterHelper.js Functions**
+**filterHelper.js Functions**
 
-* populateRank is a function that retrieves the available Jedi ranks from the getRanks() method of the Apex controller and assigns the returned value to rankOptions
-* fireChangeEvt is an event handler that fires the filterSelect event when a different rank is selected
+* populateEliminated is a function that sets the values for options to true and false
+* populatePlanets is a function that retrieves all planets in the database from the populatePlanets() method of the Apex controller and stores the returned value in planetOptions
+* populateRank is a function that retrieves the available Jedi ranks from the getRanks() method of the Apex controller and assigns the returned value to options
+* fireChangeEvt is an event handler that fires the filterSelect event when a different rank, planet, or eliminated status is selected
 
 **Apex Controller**
 
