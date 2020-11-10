@@ -14,14 +14,17 @@ This component does these things.
 * interfaceNamespace:interfaceName
 
 **Attributes**
+
 | name | type | default |
 | - - - - - - - - - | - - - - - - -  | - - - - - - - - - - -  |
 
 **Event Handlers**
+
 | name | event | action |
 | - - - - - - - - - | - - - - - - - -   | - - - - - - - - - -  |
 
 **Events Fired**
+
 | name | type |
 | - - - - - - - - - | - - - - - - -  |
 
@@ -29,4 +32,5 @@ This component does these things.
 * functionName does this
 
 **Apex Controller**
+
 [apexControllerName](https://github.com/organizationNameOrHostingUsername/repositoryName/wiki/apexControllerName)
